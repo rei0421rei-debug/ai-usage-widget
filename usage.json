@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:58:00+09:00",
+  "updated_at": "2026-12-08T08:25:00+09:00",
   "services": [
     {
       "name": "Muse",
@@ -14,8 +14,8 @@
       "used_percent": null,
       "remaining_percent": null,
       "reset_at": null,
-      "reset_label": "ログイン後に表示",
-      "note": "準備中"
+      "reset_label": "対象外",
+      "note": "Freeプランのため"
     }
   ]
 }
