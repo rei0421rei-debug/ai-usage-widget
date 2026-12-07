@@ -1,0 +1,21 @@
+{
+  "updated_at": "2026-12-08T07:58:00+09:00",
+  "services": [
+    {
+      "name": "Muse",
+      "used_percent": 23,
+      "remaining_percent": 77,
+      "reset_at": "2026-12-13T08:57:00+09:00",
+      "reset_label": "12/13 8:57 リセット",
+      "note": "無料プラン週間上限"
+    },
+    {
+      "name": "Claude",
+      "used_percent": null,
+      "remaining_percent": null,
+      "reset_at": null,
+      "reset_label": "ログイン後に表示",
+      "note": "準備中"
+    }
+  ]
+}
