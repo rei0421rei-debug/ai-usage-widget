@@ -59,7 +59,6 @@ async function buildWidget() {
     dc.size = new Size(barW, barH);
     dc.opaque = false;
     dc.setFillColor(new Color("#3a3a3c"));
-    dc.fill(new Path());
     const bgPath = new Path();
     bgPath.addRoundedRect(new Rect(0, 0, barW, barH), 2.5, 2.5);
     dc.addPath(bgPath);
