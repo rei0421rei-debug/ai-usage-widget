@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-11T13:02:27+09:00",
+  "updated_at": "2026-12-11T19:02:35+09:00",
   "services": [
     {
       "name": "Muse",
-      "used_percent": 44,
-      "remaining_percent": 56,
+      "used_percent": 46,
+      "remaining_percent": 54,
       "reset_at": "2026-12-13T08:57:00+09:00",
       "reset_label": "12/13 8:57 リセット",
       "note": "無料プラン週間上限"
