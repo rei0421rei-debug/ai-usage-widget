@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-26T19:02:37+09:00",
+  "updated_at": "2026-12-27T07:59:15+09:00",
   "services": [
     {
       "name": "Muse",
-      "used_percent": 2,
-      "remaining_percent": 98,
+      "used_percent": 11,
+      "remaining_percent": 89,
       "reset_at": "2027-01-02T16:13:00+09:00",
       "reset_label": "1/2 16:13 リセット",
-      "note": "無料プラン週間上限"
+      "note": "パワープラン週間上限"
     },
     {
       "name": "Claude",
